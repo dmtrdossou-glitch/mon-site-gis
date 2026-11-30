@@ -1,0 +1,10 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "nom": "Point exemple" },
+      "geometry": { "type": "Point", "coordinates": [2.3556, 6.4485] }
+    }
+  ]
+}
