@@ -3,8 +3,18 @@
   "features": [
     {
       "type": "Feature",
-      "properties": { "nom": "Point exemple" },
+      "properties": { "nom": "Abomey-Calavi", "type": "Ville" },
       "geometry": { "type": "Point", "coordinates": [2.3556, 6.4485] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nom": "Cotonou", "type": "Ville" },
+      "geometry": { "type": "Point", "coordinates": [2.4183, 6.3703] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nom": "Ouidah", "type": "Ville" },
+      "geometry": { "type": "Point", "coordinates": [2.0856, 6.3630] }
     }
   ]
 }
