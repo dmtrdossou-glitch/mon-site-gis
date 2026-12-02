@@ -1,44 +1,24 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mon WebGIS</title>
+  <title>WebMap des communes</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <h1>Mon WebGIS</h1>
-    <button id="btn-info">À propos</button>
+    <h1>Communes</h1>
+    <input id="recherche" type="search" list="noms" placeholder="Rechercher une commune" autocomplete="off" aria-label="Rechercher une commune">
+    <datalist id="noms"></datalist>
+    <label class="bouton" for="fichier">Charger un fichier GeoJSON</label>
+    <input id="fichier" type="file" accept=".geojson,.json" hidden>
   </header>
  
   <div id="map"></div>
+  <div id="message" role="status" hidden></div>
  
-  <div id="accueil" class="modal">
-    <div class="modal-contenu">
-      <h2>Bienvenue</h2>
-      <p>Cette carte interactive présente les données de ma région.</p>
-      <button id="btn-entrer">Accéder à la carte</button>
-    </div>
-  </div>
- 
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ma carte</title>
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div id="map"></div>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="app.js"></script>
 </body>
